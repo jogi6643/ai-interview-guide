@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI/ML &amp; Full Stack Interview Coach — SBI · UCO · NeGD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Mobile Overlay -->
+    <div id="sidebar-overlay" class="sidebar-overlay" aria-hidden="true"></div>
+
+    <!-- Sidebar Navigation -->
+    <aside id="sidebar" class="sidebar" aria-label="Main Navigation">
+      <div class="sidebar-header">
+        <div class="brand">
+          <div class="brand-icon" aria-hidden="true">AI</div>
+          <div>
+            <div class="brand-title">Interview Coach</div>
+            <div class="brand-sub">SBI · UCO · NeGD</div>
+          </div>
+        </div>
+        <button id="close-sidebar-btn" class="icon-btn mobile-only" aria-label="Close menu">✕</button>
+      </div>
+
+      <nav class="nav-list">
+        <button class="nav-item active" data-view="dashboard">
+          <span class="nav-icon">📊</span>
+          <span>Dashboard &amp; Timer</span>
+        </button>
+        <button class="nav-item" data-view="tracks">
+          <span class="nav-icon">🎯</span>
+          <span>3 Role Tracks &amp; Syllabus</span>
+        </button>
+        <button class="nav-item" data-view="roadmap">
+          <span class="nav-icon">🗓️</span>
+          <span>60-Day Roadmap</span>
+        </button>
+        <button class="nav-item" data-view="topics">
+          <span class="nav-icon">🧠</span>
+          <span>35 Deep-Dive Topics</span>
+        </button>
+        <button class="nav-item" data-view="visuals">
+          <span class="nav-icon">🏗️</span>
+          <span>Architecture Lab</span>
+        </button>
+        <button class="nav-item" data-view="projects">
+          <span class="nav-icon">🛡️</span>
+          <span>3 Projects Defence</span>
+        </button>
+        <button class="nav-item" data-view="sysdesign">
+          <span class="nav-icon">⚡</span>
+          <span>System Design</span>
+        </button>
+        <button class="nav-item" data-view="interviewer">
+          <span class="nav-icon">🎙️</span>
+          <span>Real Interviewer Mode</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="profile-pill">
+          <div class="profile-avatar">8+</div>
+          <div class="profile-meta">
+            <div class="profile-name">Senior Backend → AI</div>
+            <div class="profile-detail">2 hrs/day · Hinglish + EN</div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="main-wrap">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="open-sidebar-btn" class="icon-btn mobile-only" aria-label="Open menu">☰</button>
+          <div>
+            <h1 id="page-title" class="page-title">Dashboard &amp; Daily 2-Hour Coach</h1>
+            <p id="page-subtitle" class="page-subtitle">Track progress, run your 2-hour daily routine, and jump into high-priority prep</p>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <div class="stat-chip" title="Overall Readiness">
+            <span class="dot"></span>
+            <span id="header-readiness">0% Ready</span>
+          </div>
+          <button id="theme-toggle" class="btn btn-ghost" aria-label="Toggle theme">☀️ Light</button>
+        </div>
+      </header>
+
+      <main id="main-content" class="main-content">
+        <!-- View 1: Dashboard -->
+        <section id="view-dashboard" class="view active"></section>
+
+        <!-- View 2: Role Tracks & Syllabus -->
+        <section id="view-tracks" class="view"></section>
+
+        <!-- View 3: 60-Day Roadmap -->
+        <section id="view-roadmap" class="view"></section>
+
+        <!-- View 4: 30 Deep-Dive Topics -->
+        <section id="view-topics" class="view"></section>
+
+        <!-- View 5: Visual Architecture Lab -->
+        <section id="view-visuals" class="view"></section>
+
+        <!-- View 6: 3 Projects Defence -->
+        <section id="view-projects" class="view"></section>
+
+        <!-- View 7: System Design -->
+        <section id="view-sysdesign" class="view"></section>
+
+        <!-- View 8: Real Interviewer Mode -->
+        <section id="view-interviewer" class="view"></section>
+      </main>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+
